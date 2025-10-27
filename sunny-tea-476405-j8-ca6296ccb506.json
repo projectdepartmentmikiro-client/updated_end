@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "sunny-tea-476405-j8",
+  "private_key_id": "ca6296ccb506181d34d58dbd7148c6248c3eaae9",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDAcfqO3F7hOv3U\nTnuqYAEHu89g99jinyxuksBAberv9V2V43TTjbRicB8iNIsOmMunw8aeMxDQMa54\n5iYZ4ezgcPnfxLNsViasxZ69VAoSrLr0+/04x1ChdirppA0MobklWJ5PP5HXWLOu\nTQG+difoVtfq04+0GP3pK2iI0s2x9nI87Nf60mGSsZTElfiXiYyF5WCcY+WON0bn\n2wDzs4pWFZiPx0BlE6Y5BElUtPp3KpCHBw2D5FCCt8qHQa5S/s6dyUFyRwkOgVaS\nKtBgWeTbwuXDqJ1iJym4wHtJ7UNlcMzv+kqKiHGlGU1CGI54UrTrrEzEyksREE7k\n2kbOGOcTAgMBAAECggEARHAkTWrkWQ/cFgUFKJ10sFXjlZX+rPUzXW1V7nPIkaZ+\nLiBSOyvRQxKhl838x+ehwVs3xqndaFTKudcLJLg6P8Udr6zpq/TlUxsCbU02Odbw\ns8/riSYksA7wit9a/quCxtvBjOhMCrvSRoG/RYcKgS9lIO800zTyE1prFgF1wjwG\nneOaeHDTXlW0uPPoyRPIxc4VzhtutOMfbf4GVd627hbQJOsRsqOora1EE/csbKPL\nqlLXO9gXVknSmmkJdbs/EwYEJPurTmGCpNMc2uDX5w7WNY54DFhrpWdiwzrQta9j\nx20PZgPCMEkDvF3gs+GYMIA3c2FUsq5RUSO2uIDFaQKBgQDwPNAtOTX53PYKpk3n\nmWZ0f26i5itjZYgf6Tnv0TPnlTdmNW211yE6TR632GGiDG2P2CRTiA61TlpktKUd\n0LukM6iWtFrwfHvRNrKgx+fukun7oxC44qzpt86r34yR7LCZQbADdMWSbSsOho5f\nTZZVY3JPL7NUITlPXVNvtNtemwKBgQDNEmocltBVmG0hEgs3sfkMa2t9/yQsafE+\n1Cu4emMRg2jS7o4rikIFAhRlYzlm+Q5slXDl5sY+Oc5BMZx2KR50HsEFezDNuA5O\n0sDozw5Eg51qnVIkg92zJWJDYORhvm69LmpdMfHQyln3KtADv+VnQiTNhquHVUyn\naQYNvIYk6QKBgQCCPdX2zo9uuNZDC8osh0O+YN/QPMzFBGR6OG0KkPZ81K7GIK0r\n6ke/XdQLg6naurYjR+DZ0Gd479OdyTnDIki4SrFZksnCmxpdYDQTao1ZEBj+LXeB\nZJKt2tKW54lEC3fqfmw4U3RRYBH5vAUvsdaQ0GtGduvX7nMtjcEQTJKphQKBgHCE\nKABjpw8vwMCiW9FFLvZngeTxtnE/94OXeh2P2Qdk6IDDLvIou6xvxa0TUg1znTxq\nijU5949wu//9LnGOgg0ISrOtMcvNrtwEup+B67wf0qEKjGVIjL2cR1vcr7IJgE0A\nSI+1tY3vWIlKzjMgeMe8/OBfgYGRhatc7ltfEuLxAoGAY2ki3o8fPQyt/xXCf878\nWN3UQ8AYJBgHSHQSAsMAU7y8IXBPh9w4Ts/6EAv0bZOKlbaAg+u6Wzf355iwBnrc\nAjxROi67hkGlf12h/LWdZkVCNGa0jn4FyrtoYyyed/Vv/ETNa6+WqJ8ogTrHh64E\nElV18PmrR0cskQzhdWo9HSk=\n-----END PRIVATE KEY-----\n",
+  "client_email": "colab-drive-access-952@sunny-tea-476405-j8.iam.gserviceaccount.com",
+  "client_id": "104638369945089358794",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/colab-drive-access-952%40sunny-tea-476405-j8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
